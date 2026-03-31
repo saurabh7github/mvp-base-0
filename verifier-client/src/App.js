@@ -79,7 +79,7 @@ function Layout({ network, setNetwork }) {
         {network === "fabric"
           ? "Hyperledger Fabric"
           : "Ethereum Sepolia Testnet"
-        } &bull; SHA-256 &bull; DocVerifier v3
+        } &bull; SHA-256 &bull; DocVerifier
       </footer>
     </div>
   );
