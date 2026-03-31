@@ -22,7 +22,21 @@ body {
 /* ─── Header ────────────────────────────────────────────────────────────── */
 .app-header {
   padding: 48px 0 32px;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 16px;
+  flex-wrap: nowrap;
+}
+
+.header-branding {
   text-align: center;
+  flex: 1;
+  min-width: 0;
 }
 
 .app-title {
@@ -578,6 +592,16 @@ body {
 }
 
 /* ─── Responsive ────────────────────────────────────────────────────────── */
+@media (max-width: 640px) {
+  .header-top {
+    gap: 12px;
+  }
+
+  .header-branding {
+    text-align: center;
+  }
+}
+
 @media (max-width: 480px) {
   .file-input-row {
     flex-direction: column;
